@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Projects | Cheyenne's Resume</title>
+        <link rel="stylesheet" href="../index.css" type="text/css">
+        <!--I wanted to add custom fonts from Google fonts, like the instructions said. I learned how to do it using W3 Schools (https://www.w3schools.com/css/css_font_google.asp). To add a custom font, you add a link to the font in your HTML, and you can directly access the font-family in css  -->
+        <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Lato">
+        <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Playfair+Display">
+    </head>
+    <body>
+        <div id="page-wrapper">
+            <header>
+                <h1>Cheyenne Mowatt</h1>
+                <p>My Online Resume</p>
+            </header>
+            <div id="container">
+                <nav>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../education/education.html">Education</a></li>
+                        <li><a href="../experience/experience.html">Experience</a></li>
+                        <li><a href="../skills/skills.html">Skills</a></li>
+                        <li><a href="../projects/projects.html">Projects</a></li>
+                        <li><a href="../leadership/leadership.html">Leadership</a></li>
+                    </ul>
+                </nav>
+                <main>
+                    <h2>Projects</h2>
+                    <div id="skills-main">
+                        <div class="skills">
+                            <p><strong>Movie Max</strong></p>
+                            <ul>
+                                <li class ="li-space"><strong> Tech Stack:</strong> Python, Flask, SQLAlchemy, Docker, Visual Studio Code </li>
+                                <li>Developed a Python/Flask backend with 15 REST API endpoints to manage movie data and user watch
+                                    lists in a team of 3.</li>
+                                <li>Implemented 40+ unit tests, logging, and a smoke test to ensure proper app functionality and API interaction.</li>
+                            </ul>
+                        </div>
+                        <div class="skills">
+                            <p><strong>Civic Duties</strong></p>
+                            <ul>
+                                <li class ="li-space"><strong> Tech Stack:</strong> React, HTML, CSS, MySQL, Visual Studio Code</li>
+                                <li>Awarded Girls Who Code stipend to build a website that increases voting and government knowledge in
+                                    underrepresented communities through the incorporation of a MySQL discussion forum, Cloud Translation API,
+                                    and searchable politician database.</li>
+                            </ul>
+                        </div>
+                        <div class="skills">
+                            <p><strong>Calculator</strong></p>
+                            <div id = "calculator">
+                                <div id ="input1">
+                                    <label for="one">First Number: </label><input id="one">
+                                </div>
+                                <div id ="input2">
+                                    <label for="two">Second Number: </label><input id="two">
+                                </div>
+                                <div id="buttons">
+                                    <button onclick="doAdd()">+</button>
+                                    <button onclick="doSubtract()">-</button>
+                                    <button onclick="doMultiply()">*</button>
+                                    <button onclick="doDivide()">/</button>
+                                    <button onclick="doPower()">^</button>
+                                    <button onclick="doClear()">Clear</button>
+                                </div>
+                                <h2 id="output"> Answer</h2>
+                            </div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+            <footer>
+                <p> All Rights Reserved by Cheyenne Mowatt <a href=" ">Credits</a> &#169;</p>
+            </footer>
+        </div>
+        <script src="../index.js"></script>
+    </body>
+</html>
